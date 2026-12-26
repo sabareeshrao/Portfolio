@@ -18,3 +18,20 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}.hero-frame,.hero-cut,.cutout-layer,.cutout-bg{transform:none!important}}
 
 .mobile-tesla{display:none}@media(max-width:760px){.nav-wrap nav .mobile-tesla{display:block}}
+
+
+/* Requested corrections; preserve the original editorial layout. */
+.photo-open img{object-position:50% 0}
+.photo.preserve-frame .photo-open{background:#eae6de}
+.photo.preserve-frame .photo-open img{object-fit:contain;object-position:center}
+.photo-open:hover img{transform:none}
+.cutout-bg{left:12%;right:10%;top:18%;bottom:0;background:linear-gradient(145deg,#797872,#494b4b);box-shadow:0 14px 28px -19px #292b2966}
+.cutout-stage::after{display:none}
+.cutout-layer{filter:drop-shadow(9px 10px 11px #2426262b)}
+.style-cutout .cutout-bg{background:linear-gradient(145deg,#e6e2d8,#c2bdb3)}
+.tesla-layout{grid-template-columns:1fr 1fr}
+.tesla-layout .tesla-main img{aspect-ratio:auto;object-fit:contain}
+.tesla-layout .chapter-heading{grid-column:auto;grid-row:auto}
+.fitness-grid .photo:nth-child(9),.fitness-grid .photo:nth-child(10){--ratio:1.2}
+.fitness-grid .photo:nth-child(9){grid-column:2}
+.mono-gallery{grid-template-columns:repeat(3,1fr)}
